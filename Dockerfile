@@ -21,6 +21,10 @@ COPY --chown=appuser:appuser . .
 
 USER appuser
 
+# Версія (хеш коміту) видна у відповіді GET /
+ARG APP_VERSION=local
+ENV APP_VERSION=$APP_VERSION
+
 EXPOSE 5000
 
-CMD ["gunicorn", "--bind", "0.0.0.0:5000", "--workers", "2", "run:app"]
+CMD ["gunicorn", "--bind", "0.0.0.0:5000", "--workers", "2", "--preload", "run:app"]

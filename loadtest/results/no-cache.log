@@ -1,0 +1,43 @@
+2026-12-19T11:30:38Z === Старт тесту на http://planetdrugs-wl35h6.polandcentral.cloudapp.azure.com (N=20) ===
+2026-12-19T11:30:38Z [  0s/570s] RAMP-UP   | Users:  1 | Reqs: 0 | Err: 0
+2026-12-19T11:30:53Z [ 15s/570s] RAMP-UP   | Users:  2 | Reqs: 43 | Err: 0
+2026-12-19T11:31:08Z [ 30s/570s] RAMP-UP   | Users:  4 | Reqs: 133 | Err: 0
+2026-12-19T11:31:23Z [ 45s/570s] RAMP-UP   | Users:  6 | Reqs: 228 | Err: 0
+2026-12-19T11:31:38Z [ 60s/570s] RAMP-UP   | Users:  8 | Reqs: 296 | Err: 0
+2026-12-19T11:31:53Z [ 75s/570s] RAMP-UP   | Users: 10 | Reqs: 341 | Err: 0
+2026-12-19T11:32:08Z [ 90s/570s] RAMP-UP   | Users: 12 | Reqs: 403 | Err: 0
+2026-12-19T11:32:23Z [105s/570s] RAMP-UP   | Users: 14 | Reqs: 502 | Err: 0
+2026-12-19T11:32:38Z [120s/570s] RAMP-UP   | Users: 16 | Reqs: 599 | Err: 0
+2026-12-19T11:32:53Z [135s/570s] RAMP-UP   | Users: 18 | Reqs: 729 | Err: 0
+2026-12-19T11:33:08Z [150s/570s] STEADY    | Users: 20 | Reqs: 871 | Err: 0
+2026-12-19T11:33:23Z [165s/570s] STEADY    | Users: 20 | Reqs: 1059 | Err: 0
+2026-12-19T11:33:38Z [180s/570s] STEADY    | Users: 20 | Reqs: 1194 | Err: 0
+2026-12-19T11:33:53Z [195s/570s] STEADY    | Users: 20 | Reqs: 1389 | Err: 0
+2026-12-19T11:34:08Z [210s/570s] STEADY    | Users: 20 | Reqs: 1575 | Err: 0
+2026-12-19T11:34:23Z [225s/570s] STEADY    | Users: 20 | Reqs: 1752 | Err: 0
+2026-12-19T11:34:38Z [240s/570s] STEADY    | Users: 20 | Reqs: 1939 | Err: 0
+2026-12-19T11:34:53Z [255s/570s] STEADY    | Users: 20 | Reqs: 2128 | Err: 0
+2026-12-19T11:35:08Z [270s/570s] STEADY    | Users: 20 | Reqs: 2307 | Err: 0
+2026-12-19T11:35:23Z [285s/570s] STEADY    | Users: 20 | Reqs: 2496 | Err: 0
+2026-12-19T11:35:38Z [300s/570s] STEADY    | Users: 20 | Reqs: 2687 | Err: 0
+2026-12-19T11:35:53Z [315s/570s] STEADY    | Users: 20 | Reqs: 2862 | Err: 0
+2026-12-19T11:36:08Z [330s/570s] STEADY    | Users: 20 | Reqs: 3077 | Err: 0
+2026-12-19T11:36:23Z [345s/570s] STEADY    | Users: 20 | Reqs: 3405 | Err: 0
+2026-12-19T11:36:38Z [360s/570s] STEADY    | Users: 20 | Reqs: 3752 | Err: 0
+2026-12-19T11:36:53Z [375s/570s] STEADY    | Users: 20 | Reqs: 3970 | Err: 0
+2026-12-19T11:37:08Z [390s/570s] STEADY    | Users: 20 | Reqs: 4292 | Err: 0
+2026-12-19T11:37:23Z [405s/570s] STEADY    | Users: 20 | Reqs: 4543 | Err: 0
+2026-12-19T11:37:38Z [420s/570s] STEADY    | Users: 20 | Reqs: 4886 | Err: 0
+2026-12-19T11:37:53Z [435s/570s] STEADY    | Users: 20 | Reqs: 5147 | Err: 0
+2026-12-19T11:38:08Z [450s/570s] RAMP-DOWN | Users: 19 | Reqs: 5392 | Err: 0
+2026-12-19T11:38:23Z [465s/570s] RAMP-DOWN | Users: 17 | Reqs: 5731 | Err: 0
+2026-12-19T11:38:38Z [480s/570s] RAMP-DOWN | Users: 14 | Reqs: 6043 | Err: 0
+2026-12-19T11:38:53Z [495s/570s] RAMP-DOWN | Users: 12 | Reqs: 6279 | Err: 0
+2026-12-19T11:39:08Z [510s/570s] RAMP-DOWN | Users:  9 | Reqs: 6617 | Err: 0
+2026-12-19T11:39:23Z [525s/570s] RAMP-DOWN | Users:  7 | Reqs: 6912 | Err: 0
+2026-12-19T11:39:38Z [540s/570s] RAMP-DOWN | Users:  4 | Reqs: 7138 | Err: 0
+2026-12-19T11:39:53Z [555s/570s] RAMP-DOWN | Users:  2 | Reqs: 7273 | Err: 0
+2026-12-19T11:40:08Z 
+2026-12-19T11:40:08Z === ЗВІТ ===
+2026-12-19T11:40:08Z Час: 570.2с | Запитів: 7310 | RPS: 12.82 | Помилки: 0.00% (0)
+2026-12-19T11:40:08Z p50: 706.91 мс | p95: 2859.94 мс | p99: 5432.60 мс

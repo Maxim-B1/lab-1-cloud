@@ -25,6 +25,9 @@ services:
       MYSQL_USER: root
       MYSQL_PASSWORD: localdevpassword
       MYSQL_DB: planetdrugsdirect
+      # MySQL 8 (caching_sha2_password) + PyMySQL: автентифікація лише через TLS
+      MYSQL_SSL: "true"
+      CACHE_ENABLED: "${CACHE_ENABLED:-true}"
     depends_on:
       db:
         condition: service_healthy

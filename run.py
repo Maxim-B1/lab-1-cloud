@@ -22,7 +22,12 @@ def init_db_schema(app):
     try:
         with app.app_context():
             cur = mysql.connection.cursor()
-            cur.execute("SHOW TABLES LIKE 'categories'")
+            # Блокування: кілька екземплярів можуть стартувати одночасно
+            cur.execute("SELECT GET_LOCK('init_schema', 30)")
+            cur.execute(
+                "SELECT 1 FROM information_schema.tables "
+                "WHERE table_schema = DATABASE() AND LOWER(table_name) = 'categories'"
+            )
             if cur.fetchone():
                 cur.close()
                 return
@@ -59,7 +64,11 @@ def create_app():
 
     @app.get("/")
     def index():
-        return jsonify({"status": "running", "service": "PlanetDrugsDirect API"}), 200
+        return jsonify({
+            "status": "running",
+            "service": "PlanetDrugsDirect API",
+            "version": os.getenv("APP_VERSION", "local"),
+        }), 200
 
     @app.get("/health")
     def health():

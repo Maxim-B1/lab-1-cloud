@@ -1,7 +1,11 @@
 __pycache__
 *.pyc
 .git
+.github
 .env
 *.tfstate*
 .terraform
 terraform/
+docs/
+loadtest/
+README.md

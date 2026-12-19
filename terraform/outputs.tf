@@ -3,10 +3,15 @@ output "resource_group_name" {
 }
 
 output "app_url" {
-  description = "Публічний HTTPS URL застосунку"
-  value       = "https://${azurerm_function_app_flex_consumption.api.default_hostname}"
+  description = "Публічна адреса (Application Gateway)"
+  value       = "http://${azurerm_public_ip.gateway.fqdn}"
+}
+
+output "acr_login_server" {
+  value = azurerm_container_registry.acr.login_server
 }
 
 output "mysql_fqdn" {
-  value = azurerm_mysql_flexible_server.db.fqdn
+  description = "Приватна адреса бази, доступна лише з VNet"
+  value       = azurerm_mysql_flexible_server.db.fqdn
 }

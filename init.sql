@@ -68,3 +68,11 @@ INSERT INTO Manufacturers (name, country, contact_info) VALUES
 INSERT INTO Drugs_list (drug_name, category_id, manufacturer_id, description) VALUES 
 ('Citramon', 1, 1, 'Headache and fever relief'),
 ('Aspirin', 1, 2, 'Anti-inflammatory and pain reliever');
+
+CREATE TABLE IF NOT EXISTS Drug_Usages (
+    drug_id INT NOT NULL,
+    usage_id INT NOT NULL,
+    PRIMARY KEY (drug_id, usage_id),
+    FOREIGN KEY (drug_id) REFERENCES Drugs_list(Id_drug) ON DELETE CASCADE,
+    FOREIGN KEY (usage_id) REFERENCES Usages(usage_id) ON DELETE CASCADE
+);

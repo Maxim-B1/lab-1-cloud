@@ -1,30 +1,72 @@
 variable "location" {
-  description = "Регіон Azure для розгортання"
+  description = "Регіон Azure"
   type        = string
-  default     = "germanywestcentral"
+  default     = "polandcentral"
 }
 
 variable "project_name" {
-  description = "Базовий префікс назв ресурсів"
+  description = "Префікс назв ресурсів"
   type        = string
   default     = "planetdrugs"
 }
 
 variable "db_admin_user" {
-  description = "Логін адміністратора MySQL"
+  description = "Логін адміністратора MySQL (пароль генерує Terraform)"
   type        = string
   default     = "drugadmin"
 }
 
-variable "db_admin_password" {
-  description = "Пароль адміністратора MySQL"
+variable "alert_email" {
+  description = "Адреса для сповіщень і бюджету; задається в terraform.tfvars"
   type        = string
-  sensitive   = true
-  default     = "P@ssw0rd2026!Lab"
 }
 
-variable "image_tag" {
-  description = "Тег Docker-образу в ACR"
+variable "budget_amount" {
+  description = "Місячний бюджет у валюті підписки"
+  type        = number
+  default     = 20
+}
+
+variable "min_replicas" {
+  type    = number
+  default = 1
+}
+
+variable "max_replicas" {
+  type    = number
+  default = 4
+}
+
+variable "cpu_target_percent" {
+  description = "Цільове завантаження процесора для масштабування"
+  type        = number
+  default     = 60
+}
+
+variable "cache_enabled" {
+  description = "Кеш GET /drugs/"
+  type        = bool
+  default     = true
+}
+
+variable "github_owner" {
+  type    = string
+  default = "Maxim-B1"
+}
+
+variable "github_repo" {
+  type    = string
+  default = "lab-1-cloud"
+}
+
+variable "github_owner_id" {
+  description = "Числовий id власника на GitHub"
   type        = string
-  default     = "v1"
+  default     = "184235002"
+}
+
+variable "github_repo_id" {
+  description = "Числовий id репозиторію на GitHub"
+  type        = string
+  default     = "1501754272"
 }

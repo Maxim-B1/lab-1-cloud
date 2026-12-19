@@ -1,9 +1,12 @@
 from app.db import mysql
 
 class DrugsDAO:
-    def get_all(self):
+    def get_all(self, limit=100):
         cur = mysql.connection.cursor()
-        cur.execute("SELECT Id_drug, drug_name, category_id, manufacturer_id, description FROM Drugs_list")
+        cur.execute(
+            "SELECT Id_drug, drug_name, category_id, manufacturer_id, description "
+            "FROM Drugs_list ORDER BY Id_drug DESC LIMIT %s", (limit,)
+        )
         rows = cur.fetchall()
         cur.close()
         return rows
